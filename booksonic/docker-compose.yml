@@ -9,7 +9,7 @@ services:
       - TZ=${TZ}
       - CONTEXT_PATH=${APP_PROTOCOL:-http}://${APP_DOMAIN}
     volumes:
-      - ${APP_DATA_DIR}/config:/config
+      - ${APP_DATA_DIR}/data/config:/config
       - ${ROOT_FOLDER_HOST}/media/data/books/spoken:/audiobooks
       - ${ROOT_FOLDER_HOST}/media/data/podcasts:/podcasts
     ports:

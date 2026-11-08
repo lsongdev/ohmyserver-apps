@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "Inspircd",
+  "uid": 10000,
+  "gid": 10000,
   "id": "inspircd",
   "available": true,
   "short_desc": "A modular C++ IRC server.",

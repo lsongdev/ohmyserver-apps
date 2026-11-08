@@ -29,3 +29,8 @@ it does not deploy, restart, or reconfigure installed applications. Review
 `git diff` before publishing the catalog. The earlier 2FAuth instance's
 manual runtime port override should be removed when that instance is
 redeployed from its normalized template to avoid duplicate port bindings.
+
+## Data permissions
+
+See [permissions-audit.md](permissions-audit.md) for the private data layout,
+image-user rules, reviewed fixes and verification limits.

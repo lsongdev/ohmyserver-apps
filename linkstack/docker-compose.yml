@@ -2,6 +2,9 @@ version: "3.7"
 
 services:
   linkstack:
+    depends_on:
+      linkstack-permissions:
+        condition: service_completed_successfully
     container_name: linkstack
     hostname: linkstack
     entrypoint: "/bin/sh"
@@ -89,6 +92,15 @@ services:
       traefik.http.routers.linkstack-local.middlewares: linkstack-security-headers,linkstack-forwarded-headers
       traefik.http.routers.linkstack-local.tls: true
       runtipi.managed: true
+
+  linkstack-permissions:
+    image: linkstackorg/linkstack:latest
+    user: '0:0'
+    restart: 'no'
+    entrypoint: ['/bin/sh', '-ec']
+    command: ['chown -R apache:apache /data']
+    volumes:
+      - '${APP_DATA_DIR}/data/linkstack:/data'
 
 networks:
   default_network:

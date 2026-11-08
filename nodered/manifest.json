@@ -2,6 +2,8 @@
   "$schema": "../schema.json",
   "name": "Node-RED",
   "port": 8111,
+  "uid": 1000,
+  "gid": 1000,
   "available": true,
   "exposable": true,
   "id": "nodered",

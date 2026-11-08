@@ -6,7 +6,7 @@ services:
     restart: unless-stopped
     volumes:
       - /etc/localtime:/etc/localtime:ro
-      - ${APP_DATA_DIR}/space:/space
+      - ${APP_DATA_DIR}/data/space:/space
     environment:
       - SB_USER=${SB_USER}:${SB_PASSWORD}
     ports:

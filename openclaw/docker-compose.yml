@@ -2,8 +2,8 @@ services:
   openclaw:
     image: 'alpine/openclaw:latest'
     volumes:
-      - '${APP_DATA_DIR}/config:/home/node/.openclaw'
-      - '${APP_DATA_DIR}/workspace:/home/node/.openclaw/workspace'
+      - '${APP_DATA_DIR}/data/config:/home/node/.openclaw'
+      - '${APP_DATA_DIR}/data/workspace:/home/node/.openclaw/workspace'
     environment:
       - 'NODE_ENV=production'
       - 'ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}'

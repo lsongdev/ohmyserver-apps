@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "DDNS Updater",
+  "uid": 1000,
+  "gid": 1000,
   "id": "ddns-updater",
   "available": true,
   "short_desc": "Program to keep DNS A and/or AAAA records updated for multiple DNS providers.",

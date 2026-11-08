@@ -1,5 +1,7 @@
 {
   "name": "Suwayomi",
+  "uid": 1000,
+  "gid": 1000,
   "available": true,
   "exposable": true,
   "port": 4567,

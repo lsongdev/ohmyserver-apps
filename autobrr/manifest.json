@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "autobrr",
+  "uid": 1000,
+  "gid": 1000,
   "port": 8158,
   "available": true,
   "exposable": true,

@@ -53,7 +53,7 @@ services:
       - MARIADB_USER=usermonica
       - MARIADB_PASSWORD=${MONICA_DB_PASS}
     volumes:
-      - ${APP_DATA_DIR}/mysql:/var/lib/mysql
+      - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
     restart: unless-stopped
     networks:
       - default_network

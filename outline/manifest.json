@@ -1,5 +1,7 @@
 {
   "name": "Outline",
+  "uid": 1001,
+  "gid": 1001,
   "id": "outline",
   "available": true,
   "short_desc": "A home for all your docs",

@@ -10,7 +10,7 @@ services:
     networks:
       - default_network
     volumes:
-      - ${APP_DATA_DIR}:/root/.halo2
+      - ${APP_DATA_DIR}/data/halo:/root/.halo2
     ports:
       - ${APP_PORT}:8090
     healthcheck:
@@ -57,7 +57,7 @@ services:
     networks:
       - default_network
     volumes:
-      - ${APP_DATA_DIR}/db:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
     healthcheck:
       test:
         - CMD

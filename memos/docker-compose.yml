@@ -4,7 +4,7 @@ services:
     image: neosmemo/memos:0.28.0
     container_name: memos
     volumes:
-      - ${APP_DATA_DIR}/memos:/var/opt/memos
+      - ${APP_DATA_DIR}/data/memos:/var/opt/memos
     ports:
       - ${APP_PORT}:5230
     restart: unless-stopped

@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "Planka",
+  "uid": 1000,
+  "gid": 1000,
   "port": 8016,
   "available": true,
   "exposable": true,

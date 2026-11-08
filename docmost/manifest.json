@@ -1,5 +1,7 @@
 {
   "name": "Docmost",
+  "uid": 1000,
+  "gid": 1000,
   "id": "docmost",
   "available": true,
   "short_desc": "An open-source collaborative wiki and documentation software",

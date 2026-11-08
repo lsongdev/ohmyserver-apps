@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "EMQX Open Source",
+  "uid": 1000,
+  "gid": 1000,
   "port": 18083,
   "available": true,
   "exposable": true,

@@ -1,5 +1,7 @@
 {
   "name": "Maintainerr",
+  "uid": 1000,
+  "gid": 1000,
   "available": true,
   "exposable": true,
   "port": 8030,

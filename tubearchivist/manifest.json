@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "Tube Archivist",
+  "uid": 1000,
+  "gid": 0,
   "available": true,
   "exposable": true,
   "port": 8120,

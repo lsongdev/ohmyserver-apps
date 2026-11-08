@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "bewCloud",
+  "uid": 1993,
+  "gid": 1993,
   "id": "bewcloud",
   "available": true,
   "short_desc": "The Simple Web Cloud Solution.",

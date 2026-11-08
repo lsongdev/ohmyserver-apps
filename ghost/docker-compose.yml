@@ -22,7 +22,7 @@ services:
       mail__options__auth__user: ${GHOST_MAIL_USER}
       mail__options__auth__pass: ${GHOST_MAIL_PASSWORD}
     volumes:
-      - ${APP_DATA_DIR}/content:/var/lib/ghost/content
+      - ${APP_DATA_DIR}/data/content:/var/lib/ghost/content
     networks:
       - default_network
     labels:

@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "Stalwart Mail",
+  "uid": 2000,
+  "gid": 2000,
   "available": true,
   "exposable": true,
   "platform_version": 45,

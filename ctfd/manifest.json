@@ -1,6 +1,8 @@
 {
   "$schema": "../schema.json",
   "name": "CTFd",
+  "uid": 1001,
+  "gid": 1001,
   "port": 8546,
   "available": true,
   "exposable": true,

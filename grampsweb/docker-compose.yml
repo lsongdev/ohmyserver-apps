@@ -10,14 +10,14 @@ services:
       GRAMPSWEB_TREE: ${GRAMPSWEB_TREE}
       GUNICORN_NUM_WORKERS: 1
     volumes:
-      - ${APP_DATA_DIR}/users:/app/users
-      - ${APP_DATA_DIR}/index:/app/indexdir
-      - ${APP_DATA_DIR}/thumb_cache:/app/thumbnail_cache
-      - ${APP_DATA_DIR}/cache:/app/cache
-      - ${APP_DATA_DIR}/secret:/app/secret
-      - ${APP_DATA_DIR}/db:/root/.gramps/grampsdb
-      - ${APP_DATA_DIR}/media:/app/media
-      - ${APP_DATA_DIR}/tmp:/tmp
+      - ${APP_DATA_DIR}/data/users:/app/users
+      - ${APP_DATA_DIR}/data/index:/app/indexdir
+      - ${APP_DATA_DIR}/data/thumb_cache:/app/thumbnail_cache
+      - ${APP_DATA_DIR}/data/cache:/app/cache
+      - ${APP_DATA_DIR}/data/secret:/app/secret
+      - ${APP_DATA_DIR}/data/db:/root/.gramps/grampsdb
+      - ${APP_DATA_DIR}/data/media:/app/media
+      - ${APP_DATA_DIR}/data/tmp:/tmp
     networks:
       - default_network
     labels:

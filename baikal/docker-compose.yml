@@ -2,7 +2,7 @@ services:
   baikal:
     image: 'ghcr.io/aalmenar/baikal:0.11.1'
     volumes:
-      - '${APP_DATA_DIR}/config:/var/www/baikal/config'
-      - '${APP_DATA_DIR}/specific:/var/www/baikal/Specific'
+      - '${APP_DATA_DIR}/data/config:/var/www/baikal/config'
+      - '${APP_DATA_DIR}/data/specific:/var/www/baikal/Specific'
     ports:
       - ${APP_PORT}:80
